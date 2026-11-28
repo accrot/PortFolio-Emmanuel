@@ -1,0 +1,157 @@
+/* 
+* Cette partie traite tout ce qui donne du style a mon site web de reference projet
+* Ce site a pour but d'afficher tout mes efforts de travails, jusqu'a present
+* Elle va de l'electronique a l'informatique
+*/
+
+/*Le style appliquee ici est pour la section d'html "Accueil"*/
+.body
+{
+	background-color: gray;
+	color: whitesmoke;
+	text-align: justify-all;
+	font-family: Arial, Helvetica, sans-serif;
+	font-style: normal;
+	font-size: 18px;
+	margin-left: 5px;
+	line-height: 1.7; /*la distance de phrases entre elle*/
+}
+.contenu 
+{
+	margin-left: 200px;  /*la distance depuis la partie gauche*/
+	margin-top: 150px;  /*la distance depuis la partie haut*/
+}
+.gras 
+{
+	color: black;
+	font-weight: bold;
+	 /*concerne le nom "Emmanuel Mbeka"*/
+}
+.orga 
+{
+	color: blue;
+	font-weight: bold;
+	 /*concerne le nom "startup zone"*/
+}
+
+/*Menu est la pour gerer la navigation d'une page a l'autres, sans que ça ne nous dérange.*/
+.menu 
+{
+	text-align: center;  /*alignement du menu au centre*/
+	margin-top: 100px;
+}
+.menu li 
+{
+	list-style-type: none;  /*enlevement ou (supprimer) des points devant la liste*/
+	display: inline-block;  /*la liste seras en block*/
+	padding: 10px;
+	border: 2px solid black;
+	border-radius: 30px;
+	background-color: darkgoldenrod;  /*la lumiere derriere les cases*/
+}
+.menu a 
+{
+	text-decoration: none;  /*pour eliminer les soulignements*/
+}
+.menu a:active 
+{
+	background-color: orange;  /*lorsque nous appuyons l'image derriere seras en orange*/
+}
+.menu a:visited 
+{
+	color: lightgrey;  /*la couleur des liens*/
+}
+.menu a:hover 
+{
+	color: black;  /*a l'appuis 'la couleur devient:"noir"'*/
+}
+
+/*Cette partie est pour le "projet.html"*/
+.menu-projet 
+{
+	text-align: center;
+	margin-top: 40px; /*Garder une distance, pour eviter de
+	 gacher du style a mon p'tit site vitrines*/
+}
+.menu-projet li 
+{
+	list-style-type: none; /*point devant la liste supprimer*/
+	display: inline-block; /*liste successive en une ligne*/
+	padding: 10px;
+	border-radius: 30px;
+	border: 2px solid black;
+	background-color: darkgoldenrod;
+}
+.menu-projet a 
+{
+	text-decoration: none; /*soulignement supprimer*/
+}
+.menu-projet a:active 
+{
+	background-color: orange;
+}
+.menu-projet a:visited 
+{
+	color: lightgrey;
+}
+.menu-projet a:hover 
+{
+	color: black;
+}
+.table1 a, .table2 a {
+	text-decoration: none;
+	margin-left: 4px;
+}
+.table1 th, .table2 th {
+	border: 1px solid black;
+	color: turquoise;
+	background-color: brown;
+}
+.table1 td, .table2 td {
+	border: 2px solid black;
+	color: black;
+	background-color: orange;
+}
+.table1 table {
+	margin-left: 230px;
+}
+.table1 p {
+	text-align: justify-all;
+}
+.table2 table {
+	margin-left: 200px;
+}
+
+/*Cette zone est pour "Contact.html"*/
+.contact 
+{
+	border: 2px solid black; /*la bordure noir epais*/
+	background-color: white; /*la couleur d'arriere plan*/	
+	color: black; /*la couleur de texte des coordonnees*/
+	margin-top: 90px; /*l'espace entre le haut et la bordure noir est de 90 pixel*/
+	margin-left: 300px;
+	margin-right: 300px;
+}
+.en_plus /*Information du coordennees*/
+{}
+.en_plus h3 
+{
+	color: black;
+	text-align: center;
+	/*En-tete ou titre*/
+}
+.en_plus p
+{
+	margin-left: 40px;
+}
+.en_plus a 
+{
+	text-decoration: none;
+	color: gray;
+	/*Couleur des liens*/
+}
+.en_plus a:hover 
+{
+	color: orange;
+	/*Au survole du souris*/
+}
